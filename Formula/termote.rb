@@ -6,23 +6,23 @@ class Termote < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/lamngockhuong/termote/releases/download/v2.39.0/termote-2.39.0-darwin-arm64.tar.gz"
-      sha256 "83a20e0d932699ef482d06e33de06a9f4ff6e95c0f61097bafe92673ce4db3c1"
+      url "https://github.com/lamngockhuong/termote/releases/download/v2.40.0/termote-2.40.0-darwin-arm64.tar.gz"
+      sha256 "05f01beb4f28fb9254a17ea0325f7254b6fec8e261711112d2d46fbb411cfddc"
     end
     on_intel do
-      url "https://github.com/lamngockhuong/termote/releases/download/v2.39.0/termote-2.39.0-darwin-amd64.tar.gz"
-      sha256 "3a109fd3549bcd8445091ee1600749921dd008c1a25591e068e336c3c4276172"
+      url "https://github.com/lamngockhuong/termote/releases/download/v2.40.0/termote-2.40.0-darwin-amd64.tar.gz"
+      sha256 "f9a4c48024e4f50a05ea7235829b1f1e4e6f0bbd6c8743217563092477b26cf8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lamngockhuong/termote/releases/download/v2.39.0/termote-2.39.0-linux-arm64.tar.gz"
-      sha256 "707577b1e3321a257c68ea14f13d85898797396d53bc6fc9804ae1c9bf407d81"
+      url "https://github.com/lamngockhuong/termote/releases/download/v2.40.0/termote-2.40.0-linux-arm64.tar.gz"
+      sha256 "5c4f45ef9779642e7f7d6f04176f7b8b8587e266988d680d50d328d486c9f766"
     end
     on_intel do
-      url "https://github.com/lamngockhuong/termote/releases/download/v2.39.0/termote-2.39.0-linux-amd64.tar.gz"
-      sha256 "28971f2a026c5ed087a540e1d9cff3fa6a352ef79c8ab2b0321b0c85dac551e3"
+      url "https://github.com/lamngockhuong/termote/releases/download/v2.40.0/termote-2.40.0-linux-amd64.tar.gz"
+      sha256 "3dfa954afeb3f5e1ade657227bc3315a9b2ebb4b498af00fdfb2146f62c1076a"
     end
   end
 
